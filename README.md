@@ -1,3 +1,5 @@
+![CASP — CLEAN Architecture · SOLID Principles, v1.0](assets/casp-banner-v1.0.webp)
+
 # CASP — Clean Architecture & SOLID Principles Protocol
 
 CASP binds Clean Architecture and the SOLID Principles into a single
